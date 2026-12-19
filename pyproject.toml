@@ -1,0 +1,6 @@
+[project]
+name = "french-debt-audit"
+version = "0.1.0"
+description = "Replication and critical evaluation of Rogé (2026), 'D'où vient la dette publique ?'"
+requires-python = ">=3.11"
+dependencies = ["pandas", "numpy", "matplotlib", "openpyxl", "scipy"]
